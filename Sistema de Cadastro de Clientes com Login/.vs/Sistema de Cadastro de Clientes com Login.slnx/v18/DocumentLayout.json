@@ -1,29 +1,29 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\",
+  "WorkspaceRootPath": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|c:\\users\\grego\\onedrive\\desktop\\aplica\u00E7\u00F5esmysql\\sistema de cadastro de clientes com login\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|c:\\aplica\u00E7\u00F5esmysql\\sistema de cadastro de clientes com login\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|c:\\users\\grego\\onedrive\\desktop\\aplica\u00E7\u00F5esmysql\\sistema de cadastro de clientes com login\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|c:\\users\\grego\\onedrive\\desktop\\aplica\u00E7\u00F5esmysql\\sistema de cadastro de clientes com login\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|c:\\users\\grego\\onedrive\\desktop\\aplica\u00E7\u00F5esmysql\\sistema de cadastro de clientes com login\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|c:\\users\\grego\\onedrive\\desktop\\aplica\u00E7\u00F5esmysql\\sistema de cadastro de clientes com login\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|c:\\users\\grego\\onedrive\\desktop\\aplica\u00E7\u00F5esmysql\\sistema de cadastro de clientes com login\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{39C56F8B-E936-48A4-A18C-80D3365D666E}|Sistema de Cadastro de Clientes com Login.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -52,34 +52,32 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form3.cs",
-              "DocumentMoniker": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form3.cs",
+              "DocumentMoniker": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form3.cs",
               "RelativeDocumentMoniker": "Form3.cs",
-              "ToolTip": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form3.cs",
+              "ToolTip": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form3.cs",
               "RelativeToolTip": "Form3.cs",
               "ViewState": "AgIAACoAAAAAAAAAAAAmwHgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T13:55:15.128Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-06T13:55:15.128Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Form3.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form3.cs",
+              "DocumentMoniker": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form3.cs",
               "RelativeDocumentMoniker": "Form3.cs",
               "ToolTip": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form3.cs [Design]",
-              "RelativeToolTip": "Form3.cs [Design]",
+              "RelativeToolTip": "..\\..\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form3.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T13:22:37.811Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-07-06T13:22:37.811Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form1.cs",
+              "DocumentMoniker": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form1.cs",
+              "ToolTip": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
               "ViewState": "AgIAABwAAAAAAAAAAADgvyAAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -90,38 +88,35 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Form2.cs",
-              "DocumentMoniker": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form2.cs",
+              "DocumentMoniker": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form2.cs",
               "RelativeDocumentMoniker": "Form2.cs",
-              "ToolTip": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form2.cs",
+              "ToolTip": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form2.cs",
               "RelativeToolTip": "Form2.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAADgv14AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T13:40:10.891Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-06T13:40:10.891Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form1.cs",
+              "DocumentMoniker": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form1.cs [Design]",
-              "RelativeToolTip": "Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T13:48:46.199Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-07-06T13:48:46.199Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Form2.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form2.cs",
+              "DocumentMoniker": "C:\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form2.cs",
               "RelativeDocumentMoniker": "Form2.cs",
               "ToolTip": "C:\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form2.cs [Design]",
-              "RelativeToolTip": "Form2.cs [Design]",
+              "RelativeToolTip": "..\\..\\Users\\grego\\OneDrive\\Desktop\\Aplica\u00E7\u00F5esMySql\\Sistema de Cadastro de Clientes com Login\\Form2.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-06T13:22:23.071Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-07-06T13:22:23.071Z"
             }
           ]
         }
